@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+
+
+# Distribution / packaging
+.Python
+
+#Ignore virtual environments
+env/
+venv/
+ENV/
+
+# Unwanted files and directories
+test-run/
+
+# Unit test / coverage reports
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
+*.pid
+docker-compose.override.yml
+
+

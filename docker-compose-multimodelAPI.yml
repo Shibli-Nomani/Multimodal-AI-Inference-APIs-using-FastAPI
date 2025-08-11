@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  multimodel-api:
+    build: .
+    ports:
+      - "8002:8002"  # Maps host port 8002 to container port 8002
+    volumes:
+      - .:/app
+    # IMPORTANT: The deploy section is what enables GPU access
+    # This requires the NVIDIA Container Toolkit to be installed on your host system
+   #deploy:
+     #resources:
+     #reservations:
+         #devices:
+           #- driver: nvidia
+             #count: all
+             #capabilities: [gpu]
+    environment:
+      - PYTHONUNBUFFERED=1
+    
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8002 --reload

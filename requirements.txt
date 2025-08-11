@@ -1,0 +1,26 @@
+# ========================= 
+# Web API Framework & Server
+# =========================
+fastapi[all]
+uvicorn
+python-multipart
+
+# =========================
+# Deep Learning Framework & Transformers
+# =========================
+torch
+transformers
+
+# =========================
+# Audio Processing & Speech-to-Text
+# =========================
+pydub
+coqui-tts
+gtts
+
+# =========================
+# Image Processing & Diffusion Models
+# =========================
+Pillow
+diffusers
+accelerate
